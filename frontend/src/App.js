@@ -694,6 +694,7 @@ function App() {
           </div>
         )}
       </main>
+      <Toaster />
     </div>
   );
 }
